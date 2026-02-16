@@ -1,0 +1,5 @@
+{
+  "name": "ViralShorts.ai",
+  "description": "Create viral YouTube Shorts using Veo 3.1 for video and Gemini TTS for professional audio narration.",
+  "requestFramePermissions": []
+}
